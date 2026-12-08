@@ -4387,3 +4387,6 @@ textarea:focus-visible {
 .bottom-nav .active {
   color: #3e2b20;
 }
+
+/* Keep the section jump accessible above the tall hero copy on short screens. */
+.scroll-hint { z-index: 4; }

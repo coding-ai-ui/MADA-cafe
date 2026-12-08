@@ -37,3 +37,7 @@ No deployment, live-store modification, payment, real order, or contact message 
 ## Environment handoff
 
 Development service: port 3000. Setup and startup instructions were saved in the environment configuration draft, alongside the previously proposed source-domain access addition. The draft has not been published and the source-domain addition has not been applied to this running instance. Review/save the draft in environment settings, then publish to retain the configuration for future tasks.
+
+## GitHub Pages preparation
+
+The repository-path production build (`VITE_ROUTER_MODE=hash npm run build -- --base=/MADA-cafe/`) passed a static-server browser smoke test: hero and product assets, section jump, menu navigation, search persistence, direct product reload, demo checkout and Arabic RTL. No browser exceptions or asset HTTP errors occurred. Pages publication is tracked separately in GitHub Actions.
