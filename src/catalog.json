@@ -1,0 +1,220 @@
+[
+  {
+    "id": "iced-spanish-latte",
+    "name": {
+      "en": "Iced Spanish Latte",
+      "ar": "لاتيه إسباني مثلج"
+    },
+    "description": {
+      "en": "A slow swirl of espresso, silky milk and just the right touch of sweetness. Your afternoon, made better.",
+      "ar": "مزيج من الإسبريسو والحليب الناعم مع لمسة حلاوة متوازنة. لحظة تجعل يومك أجمل."
+    },
+    "category": "coffee",
+    "price": 28,
+    "image": 0,
+    "tag": {
+      "en": "The crowd favourite",
+      "ar": "المفضل للجميع"
+    },
+    "ingredients": {
+      "en": "Espresso, milk, condensed milk, ice.",
+      "ar": "إسبريسو، حليب، حليب مكثف، ثلج."
+    },
+    "allergens": {
+      "en": "Milk.",
+      "ar": "الحليب."
+    }
+  },
+  {
+    "id": "signature-espresso",
+    "name": {
+      "en": "Signature Espresso",
+      "ar": "إسبريسو مميز"
+    },
+    "description": {
+      "en": "Small in size. Full of character. A beautifully balanced espresso with a rich, golden crema.",
+      "ar": "حجم صغير وشخصية غنية. إسبريسو متوازن بطبقة كريما ذهبية."
+    },
+    "category": "coffee",
+    "price": 18,
+    "image": 1,
+    "ingredients": {
+      "en": "Espresso coffee.",
+      "ar": "قهوة إسبريسو."
+    },
+    "allergens": {
+      "en": "No listed allergens; shared preparation area.",
+      "ar": "لا توجد مسببات حساسية مدرجة؛ يُحضّر في مساحة مشتركة."
+    }
+  },
+  {
+    "id": "iced-matcha-latte",
+    "name": {
+      "en": "Iced Matcha Latte",
+      "ar": "ماتشا لاتيه مثلج"
+    },
+    "description": {
+      "en": "Earthy matcha meets creamy milk, poured over ice for a beautifully refreshing ritual.",
+      "ar": "ماتشا بنكهة غنية تلتقي بالحليب الكريمي والثلج لطقس منعش وجميل."
+    },
+    "category": "matcha",
+    "price": 30,
+    "image": 2,
+    "tag": {
+      "en": "A fresh perspective",
+      "ar": "مذاق مختلف"
+    },
+    "ingredients": {
+      "en": "Matcha, milk, ice.",
+      "ar": "ماتشا، حليب، ثلج."
+    },
+    "allergens": {
+      "en": "Milk.",
+      "ar": "الحليب."
+    }
+  },
+  {
+    "id": "belgian-truffles",
+    "name": {
+      "en": "Belgian Chocolate Truffles",
+      "ar": "ترافل الشوكولاتة البلجيكية"
+    },
+    "description": {
+      "en": "A delicate cocoa shell gives way to a melt-in-the-middle chocolate ganache. A little moment of indulgence.",
+      "ar": "قشرة كاكاو رقيقة تخفي غاناش شوكولاتة يذوب في الفم. لحظة صغيرة من الدلال."
+    },
+    "category": "chocolate",
+    "price": 42,
+    "image": 3,
+    "tag": {
+      "en": "Made for a little indulgence",
+      "ar": "لحظة تستحق الدلال"
+    },
+    "ingredients": {
+      "en": "Chocolate, cream, butter, cocoa powder. Set of 3.",
+      "ar": "شوكولاتة، كريمة، زبدة، مسحوق كاكاو. مجموعة من ٣ قطع."
+    },
+    "allergens": {
+      "en": "Milk, soy. May contain nuts.",
+      "ar": "الحليب، الصويا. قد يحتوي على مكسرات."
+    }
+  },
+  {
+    "id": "butter-croissant",
+    "name": {
+      "en": "Butter Croissant",
+      "ar": "كرواسون بالزبدة"
+    },
+    "description": {
+      "en": "Golden, delicate layers with a soft centre. The perfect companion to your morning coffee.",
+      "ar": "طبقات ذهبية هشة بقلب طري. الرفيق المثالي لقهوتك الصباحية."
+    },
+    "category": "bakery",
+    "price": 19,
+    "image": 4,
+    "ingredients": {
+      "en": "Wheat flour, butter, milk, yeast, egg.",
+      "ar": "دقيق القمح، زبدة، حليب، خميرة، بيض."
+    },
+    "allergens": {
+      "en": "Wheat, milk, eggs.",
+      "ar": "القمح، الحليب، البيض."
+    }
+  },
+  {
+    "id": "chocolate-fudge-cake",
+    "name": {
+      "en": "Chocolate Fudge Cake",
+      "ar": "كيكة الشوكولاتة الغنية"
+    },
+    "description": {
+      "en": "Layers of rich chocolate sponge and silky ganache. For the days that deserve something extraordinary.",
+      "ar": "طبقات من كيك الشوكولاتة الغني والغاناش الناعم. للأيام التي تستحق شيئًا استثنائيًا."
+    },
+    "category": "bakery",
+    "price": 36,
+    "image": 5,
+    "tag": {
+      "en": "Love at first bite",
+      "ar": "حب من أول لقمة"
+    },
+    "ingredients": {
+      "en": "Chocolate, wheat flour, eggs, butter, cream.",
+      "ar": "شوكولاتة، دقيق القمح، بيض، زبدة، كريمة."
+    },
+    "allergens": {
+      "en": "Wheat, eggs, milk, soy.",
+      "ar": "القمح، البيض، الحليب، الصويا."
+    }
+  },
+  {
+    "id": "iced-vanilla-latte",
+    "name": {
+      "en": "Iced Vanilla Latte",
+      "ar": "لاتيه الفانيليا المثلج"
+    },
+    "description": {
+      "en": "Comforting vanilla, bold espresso and a long, cool finish. A familiar favourite, thoughtfully made.",
+      "ar": "فانيليا ناعمة وإسبريسو غني ونهاية باردة منعشة. مذاق مفضل بعناية."
+    },
+    "category": "coffee",
+    "price": 27,
+    "image": 0,
+    "ingredients": {
+      "en": "Espresso, milk, vanilla syrup, ice.",
+      "ar": "إسبريسو، حليب، شراب فانيليا، ثلج."
+    },
+    "allergens": {
+      "en": "Milk.",
+      "ar": "الحليب."
+    }
+  },
+  {
+    "id": "dark-chocolate-selection",
+    "name": {
+      "en": "Dark Chocolate Selection",
+      "ar": "تشكيلة الشوكولاتة الداكنة"
+    },
+    "description": {
+      "en": "Deep cocoa notes and a lingering finish. A small selection to savour slowly or share with someone special.",
+      "ar": "نكهات كاكاو عميقة ولمسة تدوم. تشكيلة صغيرة للاستمتاع على مهل أو المشاركة."
+    },
+    "category": "chocolate",
+    "price": 58,
+    "image": 3,
+    "ingredients": {
+      "en": "Dark chocolate, cocoa butter, cocoa powder. Set of 6.",
+      "ar": "شوكولاتة داكنة، زبدة كاكاو، مسحوق كاكاو. مجموعة من ٦ قطع."
+    },
+    "allergens": {
+      "en": "Soy. May contain milk and nuts.",
+      "ar": "الصويا. قد يحتوي على الحليب والمكسرات."
+    }
+  },
+  {
+    "id": "chocolate-gift-box",
+    "name": {
+      "en": "The Chocolate Gift Box",
+      "ar": "علبة هدايا الشوكولاتة"
+    },
+    "description": {
+      "en": "A thoughtful little thank you, a celebration, or simply because. Twelve chocolate moments, ready to share.",
+      "ar": "هدية امتنان أو احتفال أو لمجرد إسعاد من تحب. اثنتا عشرة لحظة شوكولاتة للمشاركة."
+    },
+    "category": "chocolate",
+    "price": 95,
+    "image": 3,
+    "tag": {
+      "en": "A thoughtful gift",
+      "ar": "هدية من القلب"
+    },
+    "ingredients": {
+      "en": "Assorted chocolate truffles. Set of 12.",
+      "ar": "ترافل شوكولاتة متنوع. مجموعة من ١٢ قطعة."
+    },
+    "allergens": {
+      "en": "Milk, soy, nuts.",
+      "ar": "الحليب، الصويا، المكسرات."
+    }
+  }
+]
